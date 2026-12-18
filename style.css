@@ -28,3 +28,33 @@
 .form-trap{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0!important}
 .contact-direct{margin-top:34px;padding-top:26px;border-top:1px solid #e2e8f0}
 @media(max-width:700px){.form-grid{grid-template-columns:1fr}.quote-form{padding:20px}}
+
+/* Hapalo */
+.hp-badge{text-align:center}
+.hp-badge img{max-width:300px;margin:0 auto}
+.hp-badge-name{font-size:38px;font-weight:900;color:var(--navy);letter-spacing:.02em;margin-top:6px}
+.hp-badge-sub{color:var(--muted);font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.1em}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.split .head{margin-bottom:0}
+.hp-points{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.hp-points .fact span,.facts .fact span{color:var(--muted);font-size:15px}
+.hp-diagram{border:1px solid var(--line);border-radius:18px;background:#fff;padding:18px;overflow-x:auto}
+.hp-diagram svg{display:block;width:100%;min-width:640px;height:auto}
+.hp-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:hp}
+.hp-step{border:1px solid var(--line);border-radius:16px;padding:24px;background:#fff}
+.hp-step::before{counter-increment:hp;content:"0" counter(hp);display:block;color:var(--blue);font-weight:900;font-size:22px;margin-bottom:8px}
+.hp-step b{display:block;color:var(--navy);margin-bottom:6px}
+.hp-step span{color:var(--muted);font-size:15px}
+.hp-list{padding-left:20px;color:#4e5d70}
+.hp-list li{margin:6px 0}
+.hp-chips{display:flex;flex-wrap:wrap;gap:10px}
+.hp-chips span{border:1px solid #cfdcf0;border-radius:999px;padding:8px 16px;font-weight:800;color:var(--navy);background:#fff;font-size:14px}
+.hp-note{color:var(--muted);font-size:13px;margin-top:18px}
+.hapalo-band{background:linear-gradient(135deg,#07182f,#0b326c);color:#fff;padding:55px 0}
+.hapalo-band h2{font-size:38px;margin:0 0 10px}
+.hapalo-band p{max-width:800px;color:#d5deeb}
+.hapalo-band .eyebrow{color:#76aaff}
+.hapalo-band .btn{border-color:#fff;color:var(--navy);background:#fff}
+@media(max-width:900px){.split{grid-template-columns:1fr}.hp-steps{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.hp-points,.hp-steps{grid-template-columns:1fr}.hapalo-band h2{font-size:30px}}
+.hp-small{font-size:14px;color:var(--blue)!important;font-weight:700}
